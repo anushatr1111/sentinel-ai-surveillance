@@ -1,94 +1,80 @@
-# ======================
-# 🔐 Environment Files
-# ======================
+# ===============================
+# 🔒 ENVIRONMENT FILES
+# ===============================
 .env
 .env.*
+*.env
 frontend/.env.local
-
-# ======================
-# 🐍 Python (Backend)
-# ======================
-__pycache__/
-*.py[cod]
-*.so
-*.pyd
-*.pyo
-*.pkl
-
-# Virtual environments
+# Python virtual environment
 venv/
-env/
-.venv/
-
-# ======================
-# 🤖 AI / Model Files
-# ======================
+# ===============================
+# 🧠 ML MODELS (VERY IMPORTANT)
+# ===============================
 *.pt
+*.pth
 *.onnx
-backend/yolov8*.pt
-backend/weapon_model_path.txt
-backend/weapon_model_classes.txt
+*.h5
+*.pb
 
-# ======================
-# 📊 Logs & Data
-# ======================
-*.log
+# ===============================
+# 📁 LOGS & RUNTIME DATA
+# ===============================
 backend/logs/
-logs/
+*.log
 *.json
 
-# ======================
-# 📸 Media Files
-# ======================
+# ===============================
+# 🖼️ MEDIA FILES
+# ===============================
 backend/screenshots/
 backend/videos/
 *.jpg
+*.jpeg
 *.png
 *.mp4
 *.avi
 
-# ======================
-# ⚙️ Build / Cache
-# ======================
-build/
-dist/
-*.egg-info/
+# ===============================
+# 🐍 PYTHON CACHE
+# ===============================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
-# ======================
-# 💻 IDE / Editor
-# ======================
-.vscode/
-.idea/
-*.swp
-
-# ======================
-# 🌐 Node.js (Frontend)
-# ======================
-frontend/node_modules/
+# ===============================
+# 📦 NODE MODULES
+# ===============================
 node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
+frontend/node_modules/
 
-# Next.js build
-frontend/.next/
+# ===============================
+# ⚡ NEXT.JS BUILD FILES
+# ===============================
 .next/
+frontend/.next/
+out/
 
-# ======================
-# 🐳 Docker
-# ======================
-*.log
-docker-compose*
-.dockerignore
-
-# ======================
-# 🗄️ OS Files
-# ======================
+# ===============================
+# 🧾 SYSTEM FILES
+# ===============================
 .DS_Store
 Thumbs.db
 
-# ======================
-# 📄 Misc
-# ======================
-Structure.txt
-New Text Document.txt
+# ===============================
+# 🐳 DOCKER (OPTIONAL)
+# ===============================
+*.env.docker
+
+# ===============================
+# 📂 RANDOM / TEMP FILES
+# ===============================
+*.tmp
+*.temp
+*.bak
+
+# ===============================
+# 🚫 UNWANTED VERSION FOLDERS
+# ===============================
+backend/4.40.0
+backend/4.8.0
