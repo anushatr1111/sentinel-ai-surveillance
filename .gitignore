@@ -1,0 +1,94 @@
+# ======================
+# 🔐 Environment Files
+# ======================
+.env
+.env.*
+frontend/.env.local
+
+# ======================
+# 🐍 Python (Backend)
+# ======================
+__pycache__/
+*.py[cod]
+*.so
+*.pyd
+*.pyo
+*.pkl
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# ======================
+# 🤖 AI / Model Files
+# ======================
+*.pt
+*.onnx
+backend/yolov8*.pt
+backend/weapon_model_path.txt
+backend/weapon_model_classes.txt
+
+# ======================
+# 📊 Logs & Data
+# ======================
+*.log
+backend/logs/
+logs/
+*.json
+
+# ======================
+# 📸 Media Files
+# ======================
+backend/screenshots/
+backend/videos/
+*.jpg
+*.png
+*.mp4
+*.avi
+
+# ======================
+# ⚙️ Build / Cache
+# ======================
+build/
+dist/
+*.egg-info/
+
+# ======================
+# 💻 IDE / Editor
+# ======================
+.vscode/
+.idea/
+*.swp
+
+# ======================
+# 🌐 Node.js (Frontend)
+# ======================
+frontend/node_modules/
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Next.js build
+frontend/.next/
+.next/
+
+# ======================
+# 🐳 Docker
+# ======================
+*.log
+docker-compose*
+.dockerignore
+
+# ======================
+# 🗄️ OS Files
+# ======================
+.DS_Store
+Thumbs.db
+
+# ======================
+# 📄 Misc
+# ======================
+Structure.txt
+New Text Document.txt

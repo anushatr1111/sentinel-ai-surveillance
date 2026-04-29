@@ -1,0 +1,36 @@
+# ─── SENTINEL AI v2 — Upgraded Requirements ──────────────────────────────────
+# Use >= to avoid downgrading existing packages
+
+# Web Framework
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+python-multipart>=0.0.6
+websockets>=12.0
+
+# Authentication
+python-jose[cryptography]>=3.3.0
+passlib[bcrypt]>=1.7.4
+
+# Data Validation
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+
+# ─── Computer Vision (UPGRADED) ──────────────────────────────────────────────
+torch>=2.1.0
+torchvision>=0.16.0
+ultralytics>=8.0.0          # YOLOv8x auto-downloads yolov8x.pt on first use
+opencv-python>=4.8.0
+numpy>=1.24.0
+Pillow>=10.0.0
+onnxruntime>=1.16.0
+
+# ─── Hugging Face (UPGRADED models) ──────────────────────────────────────────
+transformers>=4.35.0        # SAM + CLIP large
+huggingface-hub>=0.19.0
+
+# ─── Tracking ────────────────────────────────────────────────────────────────
+lapx>=0.5.2                 # ByteTrack dependency
+
+# ─── Utilities ───────────────────────────────────────────────────────────────
+aiofiles>=23.2.1
+python-dotenv>=1.0.0
